@@ -1,0 +1,21 @@
+{
+  "name": "@anchormock/examples",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A runnable TypeScript wallet harness driving SEP-10/24 flows against an AnchorMock mock Stellar anchor",
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "harness": "tsx src/harness.ts",
+    "test": "node --import tsx --test src/harness.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
